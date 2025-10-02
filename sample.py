@@ -106,7 +106,34 @@ pipeline = SimpleSequentialChain(chains=[summarize_chain, rephrase_chain], verbo
 output = pipeline.run("The global AI market is projected to grow significantly over the next decade.")
 print(output)
 """, language="python")
-st.markdown('</div>', unsafe_allow_html=True)
+st.markdown("""
+    <style>
+        .main {
+            padding-left: 5%;
+            padding-right: 5%;
+        }
+        h1, h2, h3 {
+            color: #232f3e;
+        }
+        .stApp {
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .highlight {
+            background-color: #ff9900;
+            padding: 0.2em 0.4em;
+            border-radius: 4px;
+            color: white;
+            font-weight: bold;
+        }
+        .codeblock {
+            background-color: #232f3e;
+            color: #ffffff;
+            padding: 1em;
+            border-radius: 6px;
+            font-size: 0.9em;
+        }
+    </style>
+""", unsafe_allow_html=True)
 
 # Section 5
 st.subheader("🧠 Advanced Composition with SequentialChain")
